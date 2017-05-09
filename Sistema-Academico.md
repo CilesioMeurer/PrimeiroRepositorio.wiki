@@ -9,6 +9,8 @@ Cadastro de turmas
 
 ### Relatório
 
+### FLUXOS ALTERNATIVOS
+
 ### ESTRUTURAS DE DADOS
 **(TURMA)**
 1. Nome
@@ -18,3 +20,5 @@ Cadastro de turmas
 
 
 ### REGRAS DE NEGÓCIO
+**(R1)** Validas o nome da turma
+- 
