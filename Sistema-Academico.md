@@ -9,3 +9,12 @@ Cadastro de turmas
 
 ### Relatório
 
+### ESTRUTURAS DE DADOS
+**(TURMA)**
+1. Nome
+2. Curso
+3. Disciplina
+4. Ano Letivo
+
+
+### REGRAS DE NEGÓCIO
